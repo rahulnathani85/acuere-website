@@ -1,3 +1,47 @@
+WEEK OF 1 DEC 2026 (for review Tue 1 Dec)
+
+POST 4 (suggested Wed 2 Dec) - SAST open offer price, infrequently traded shares
+(Article must go live on main first. Reshare on the Acuere page the same day.)
+
+Since 3 January 2026, if an open offer is made for shares that are not frequently traded, the price under Regulation 8(2)(e) of the SEBI Takeover Regulations has to be determined by an independent registered valuer.
+
+Earlier, the acquirer and the manager to the offer worked it out themselves.
+
+"Frequently traded" has its own test here. Traded turnover in the 12 calendar months before the month of the public announcement has to be at least 10% of the shares of that class. It is not the ICDR test, so the preferential issue working can't just be carried over.
+
+The valuer's figure is not automatically the offer price. The offer price is still the highest of the negotiated price, what the acquirer paid in the look-back periods, and the valuer's price.
+
+The regulation names book value and comparable trading multiples, plus other customary methods. It gives no weights. That is where the report has to show its reasoning.
+
+Valuations already under way when the change came in had nine months to finish the old way. That window has closed, so these open offers now need an independent RV.
+
+I've written a note on what the report should cover: https://acuereconsultancy.com/blog/sast-open-offer-price-infrequently-traded-shares.html
+
+#SEBI #OpenOffer #Takeover #Valuation #RegisteredValuer
+
+
+ACUERE COMPANY PAGE (suggested Fri 4 Dec) - Educational, IPEV 2025 / AIF
+(Links to the live IPEV article. Different topic and wording from Post 4.)
+
+A recent funding round is not fair value by default.
+
+The 2025 edition of the IPEV Valuation Guidelines applies to quarterly reporting periods beginning on or after 1 April 2026. For Indian AIFs, SEBI's standardised approach routes the valuation of unlisted and thinly traded holdings through industry-endorsed guidelines, which are the IPEV Guidelines.
+
+The 2025 edition is clearer on one point: the price of a recent investment is a relevant input, but it cannot simply be carried forward. The valuer has to assess what has changed since the round, calibrate inputs to the entry price, and roll that calibration forward at each measurement date.
+
+Three checks for fund managers before the next valuation date:
+
+- Which holdings are still carried at the last round price, and what has changed since
+- Whether CCPS and CCD terms, such as liquidation preferences and conversion terms, are reflected in the value
+- Whether any change in method needs disclosure of both the old and new valuation to investors
+
+Our note on what the 2025 Guidelines change for Indian AIFs: https://acuereconsultancy.com/blog/ipev-2025-guidelines-aif-valuation-india.html
+
+#AIF #IPEV #Valuation #AlternativeInvestments #SEBI
+
+
+------------------------------------------------------------
+
 POST 2 (19 Nov) - Control premium
 
 When a listed company's preferential issue may change control, the registered valuer's report under SEBI ICDR Regulation 166A has to do more than give a price.
