@@ -1,3 +1,53 @@
+WEEK OF 8 DEC 2026 (for review Tue 8 Dec)
+
+POST 4 (suggested Wed 9 Dec) - SAST open offer price, infrequently traded shares
+(Carried over from 1 Dec. Article must go live on main first. Reshare on the Acuere page the same day.
+Corrected: amendment took effect 2 January 2026, not 3 January.)
+
+Since 2 January 2026, if an open offer is made for shares that are not frequently traded, the price under Regulation 8(2)(e) of the SEBI Takeover Regulations has to be determined by an independent registered valuer.
+
+Earlier, the acquirer and the manager to the offer worked it out themselves.
+
+"Frequently traded" has its own test here. Traded turnover in the 12 calendar months before the month of the public announcement has to be at least 10% of the shares of that class. It is not the ICDR test, so the preferential issue working can't just be carried over.
+
+The valuer's figure is not automatically the offer price. The offer price is still the highest of the negotiated price, what the acquirer paid in the look-back periods, and the valuer's price.
+
+The regulation names book value and comparable trading multiples, plus other customary methods. It gives no weights. That is where the report has to show its reasoning.
+
+Valuations already under way when the change came in had nine months to finish the old way. That window has closed, so these open offers now need an independent RV.
+
+I've written a note on what the report should cover: https://acuereconsultancy.com/blog/sast-open-offer-price-infrequently-traded-shares.html
+
+#SEBI #OpenOffer #Takeover #Valuation #RegisteredValuer
+
+
+ACUERE COMPANY PAGE (suggested Fri 11 Dec) - Educational, NCLT share exchange ratio
+(Links to the live NCLT article. Different topic and wording from Post 4.)
+
+A share exchange ratio is a relative number.
+
+In an NCLT merger, what matters is not what each company is worth on its own. It is the value of one share of the transferor against one share of the transferee, measured the same way and on the same date.
+
+For listed companies, SEBI's master circular on schemes requires the registered valuer's report to show the workings, the value per share under the asset, income and market approaches, and the weight given to each. A SEBI-registered merchant banker then gives a fairness opinion on that valuation.
+
+Points that most often move the ratio:
+
+- The weights given to the market, income and asset approaches
+- Share counts on a fully diluted basis, including ESOPs, convertible preference shares and warrants
+- Cross-holdings that are cancelled on the merger
+- Dividends, bonus issues or fund raises between the valuation date and the effective date
+- The market price window, and whether it ends before any leak or announcement
+- Projections for both companies tested on the same footing
+
+In the illustrative example in our note, changing only the weights moves the ratio from 39 to 42 shares for every 100 held.
+
+Our note on what drives the number: https://acuereconsultancy.com/blog/share-exchange-ratio-nclt-merger-valuation.html
+
+#Mergers #NCLT #Valuation #SEBI #ListedCompanies
+
+
+------------------------------------------------------------
+
 WEEK OF 1 DEC 2026 (for review Tue 1 Dec)
 
 POST 4 (suggested Wed 2 Dec) - SAST open offer price, infrequently traded shares
