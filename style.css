@@ -732,3 +732,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .blog-article-body th { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--btx-dim); font-weight: 500; }
 .blog-article-body td.num, .blog-article-body th.num { text-align: right; white-space: nowrap; }
 .blog-article-body tr.total td { font-weight: 600; border-bottom: 2px solid #2A2F38; }
+
+/* ============ TESTIMONIALS ============ */
+.testimonial { max-width: 880px; margin: 0; padding: 44px 0 0; border-top: 1px solid var(--line-d); }
+.testimonial-quote p {
+    font-family: var(--font-display); font-style: italic; font-weight: 400;
+    font-size: clamp(1.3rem, 2.4vw, 1.85rem); line-height: 1.45; color: #fff;
+}
+.testimonial-cite { margin-top: 30px; display: flex; flex-direction: column; gap: 6px; }
+.testimonial-name { font-weight: 600; color: var(--gold-2); font-size: 1.02rem; }
+.testimonial-role { color: var(--ttx-dim); font-size: 0.95rem; }
+.testimonial-context {
+    font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold); margin-top: 8px;
+}
