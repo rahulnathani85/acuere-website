@@ -1,3 +1,51 @@
+WEEK OF 15 DEC 2026 (for review Tue 15 Dec)
+
+POST 4 (suggested Wed 16 Dec) - SAST open offer price, infrequently traded shares
+(Carried over from 8 Dec, text unchanged. Article must go live on main first; go-live date now set to 16 Dec.
+Re-checked against the Gazette text of the SAST (Amendment) Regulations 2025: in force on the 30th day from
+publication on 3 Dec 2025, nine-month transition proviso in Reg 8(2)(e), 8(4), 8(16). Reshare on the Acuere page the same day.)
+
+Since 2 January 2026, if an open offer is made for shares that are not frequently traded, the price under Regulation 8(2)(e) of the SEBI Takeover Regulations has to be determined by an independent registered valuer.
+
+Earlier, the acquirer and the manager to the offer worked it out themselves.
+
+"Frequently traded" has its own test here. Traded turnover in the 12 calendar months before the month of the public announcement has to be at least 10% of the shares of that class. It is not the ICDR test, so the preferential issue working can't just be carried over.
+
+The valuer's figure is not automatically the offer price. The offer price is still the highest of the negotiated price, what the acquirer paid in the look-back periods, and the valuer's price.
+
+The regulation names book value and comparable trading multiples, plus other customary methods. It gives no weights. That is where the report has to show its reasoning.
+
+Valuations already under way when the change came in had nine months to finish the old way. That window has closed, so these open offers now need an independent RV.
+
+I've written a note on what the report should cover: https://acuereconsultancy.com/blog/sast-open-offer-price-infrequently-traded-shares.html
+
+#SEBI #OpenOffer #Takeover #Valuation #RegisteredValuer
+
+
+ACUERE COMPANY PAGE (suggested Fri 18 Dec) - Services (educational-led), links to the live merchant banker / fund manager page
+(Services slot is due: the page's last services post was 19 Nov, with five educational posts since. Different wording from Post 4.)
+
+Which SEBI transactions need a report signed by an independent Registered Valuer?
+
+Five that merchant bankers, fund managers and company secretaries meet most often:
+
+- A preferential issue of more than 5%, or one that changes control (ICDR Regulation 166A). The floor price is the higher of the Regulation 164 price and the valuer's price. Where control changes, the report also gives guidance on control premium.
+- A preferential issue of shares that are infrequently traded (ICDR Regulation 165).
+- A preferential issue paid for by a swap of shares (ICDR Regulation 163(3)).
+- An open offer for shares that are not frequently traded (Takeover Regulations, Regulation 8(2)(e), since January 2026).
+- The valuation of an AIF's investments by an independent valuer who meets SEBI's eligibility criteria, at least every six months for Category I and II funds.
+
+Acuere is led by CA Rahul Nathani, FCA and IBBI Registered Valuer (Securities or Financial Assets), Reg. No. IBBI/RV/02/2022/14763. He can prepare each of these reports and meets SEBI's criteria for an AIF independent valuer.
+
+Share the transaction type and your deadline. We will confirm the regulation, the document list and a delivery date.
+
+https://acuereconsultancy.com/registered-valuer-for-merchant-bankers.html
+
+#SEBI #RegisteredValuer #Valuation #MerchantBanking #AIF
+
+
+------------------------------------------------------------
+
 WEEK OF 8 DEC 2026 (for review Tue 8 Dec)
 
 POST 4 (suggested Wed 9 Dec) - SAST open offer price, infrequently traded shares
