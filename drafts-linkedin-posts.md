@@ -1,3 +1,54 @@
+WEEK OF 22 DEC 2026 (for review Tue 22 Dec)
+
+POST 4 (suggested Wed 23 Dec) - SAST open offer price, infrequently traded shares
+(Carried over from 15 Dec. Article must go live on main first; go-live date now set to 23 Dec.
+Changed: "Since 2 January 2026" is now "Since January 2026". SEBI's own consolidated text of the
+Takeover Regulations shows the change in force from 3 January 2026, which differs from the 2 January
+we had worked out from the Gazette. The month is safe either way. Reshare on the Acuere page the same day.)
+
+Since January 2026, if an open offer is made for shares that are not frequently traded, the price under Regulation 8(2)(e) of the SEBI Takeover Regulations has to be determined by an independent registered valuer.
+
+Earlier, the acquirer and the manager to the offer worked it out themselves.
+
+"Frequently traded" has its own test here. Traded turnover in the 12 calendar months before the month of the public announcement has to be at least 10% of the shares of that class. It is not the ICDR test, so the preferential issue working can't just be carried over.
+
+The valuer's figure is not automatically the offer price. The offer price is still the highest of the negotiated price, what the acquirer paid in the look-back periods, and the valuer's price.
+
+The regulation names book value and comparable trading multiples, plus other customary methods. It gives no weights. That is where the report has to show its reasoning.
+
+Valuations already under way when the change came in had nine months to finish the old way. That window has closed, so these open offers now need an independent RV.
+
+I've written a note on what the report should cover: https://acuereconsultancy.com/blog/sast-open-offer-price-infrequently-traded-shares.html
+
+#SEBI #OpenOffer #Takeover #Valuation #RegisteredValuer
+
+
+ACUERE COMPANY PAGE (suggested Fri 25 Dec or Mon 28 Dec) - Educational, AIF valuation timelines
+(Links to the live AIF independent valuer article; every fact is from that article. AIF topic, so it
+does not repeat Post 4. If the 18 Dec services post did not go out, it can follow in January.)
+
+An AIF's valuation report has a date on it. That date now sets two other deadlines.
+
+Performance benchmarking: valuations based on investee companies' audited data as of 31 March have to be reported to benchmarking agencies by 31 October each year.
+
+NAV reporting to depositories: under SEBI's circular of 6 February 2026, where an independent valuer is appointed, the date of the valuer's report is treated as the valuation date for the reporting timeline.
+
+A late valuation report means a late filing.
+
+Four checks for fund managers before the next valuation cycle:
+
+- Do the investment agreements set a date by which investee companies share audited accounts?
+- When does the valuer need the data to deliver in time?
+- Does the valuer meet SEBI's criteria: IBBI registration, ICAI, ICSI or ICMAI membership or the CFA charter, at least three years valuing unlisted securities, and no association with the manager, sponsor or trustee?
+- If a valuation method changes, is the valuation on both the old and new method ready for disclosure to investors?
+
+Our note on who qualifies as an AIF's independent valuer and the deadlines that follow the report: https://acuereconsultancy.com/blog/aif-independent-valuer-sebi-eligibility.html
+
+#AIF #AlternativeInvestments #Valuation #SEBI #FundManagement
+
+
+------------------------------------------------------------
+
 WEEK OF 15 DEC 2026 (for review Tue 15 Dec)
 
 POST 4 (suggested Wed 16 Dec) - SAST open offer price, infrequently traded shares
