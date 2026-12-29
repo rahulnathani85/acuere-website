@@ -1,3 +1,51 @@
+WEEK OF 29 DEC 2026 (for review Tue 29 Dec)
+
+POST 4 (suggested Wed 30 Dec) - SAST open offer price, infrequently traded shares
+(Carried over from 22 Dec, text unchanged. Article must go live on main first; go-live date now set to 30 Dec.
+Re-checked 29 Dec: SEBI's consolidated Takeover Regulations (amended up to 5 Dec 2025) still show the
+valuer definition in force from 3 January 2026, and no later amendment to Regulation 8 turned up.
+Reshare on the Acuere page the same day.)
+
+Since January 2026, if an open offer is made for shares that are not frequently traded, the price under Regulation 8(2)(e) of the SEBI Takeover Regulations has to be determined by an independent registered valuer.
+
+Earlier, the acquirer and the manager to the offer worked it out themselves.
+
+"Frequently traded" has its own test here. Traded turnover in the 12 calendar months before the month of the public announcement has to be at least 10% of the shares of that class. It is not the ICDR test, so the preferential issue working can't just be carried over.
+
+The valuer's figure is not automatically the offer price. The offer price is still the highest of the negotiated price, what the acquirer paid in the look-back periods, and the valuer's price.
+
+The regulation names book value and comparable trading multiples, plus other customary methods. It gives no weights. That is where the report has to show its reasoning.
+
+Valuations already under way when the change came in had nine months to finish the old way. That window has closed, so these open offers now need an independent RV.
+
+I've written a note on what the report should cover: https://acuereconsultancy.com/blog/sast-open-offer-price-infrequently-traded-shares.html
+
+#SEBI #OpenOffer #Takeover #Valuation #RegisteredValuer
+
+
+ACUERE COMPANY PAGE (suggested Fri 1 Jan or Mon 4 Jan) - Educational, Reg 164 formula and the Articles
+(Links to the live listed-company ICDR article; every fact is from that article. New angle: the
+Articles of Association check, not used in any earlier post. Different topic and wording from Post 4.
+If the 22 Dec AIF timelines post has not gone out yet, use it the following week.)
+
+For most preferential issues by a listed company, no valuation report is needed.
+
+If the shares are frequently traded and have been listed for 90 trading days or more, SEBI ICDR Regulation 164(1) sets the floor price on a formula: the higher of the 90 trading day and the 10 trading day volume weighted average price.
+
+The formula is not always the end of it. Before the board meeting, four checks:
+
+- Turnover test: was traded turnover in the 240 trading days before the relevant date at least 10% of the shares of that class? If not, Regulation 165 needs an independent Registered Valuer.
+- Size and control: will any allottee, with persons acting in concert, get more than 5% of the post-issue fully diluted capital, or will control change? Then Regulation 166A applies.
+- Consideration: is any part of it not cash? It must then be a swap of shares, backed by a valuer's report under Regulation 163(3).
+- Articles of Association: do they call for a valuation of their own? In 2021, SEBI directed PNB Housing Finance not to act on a preferential issue until it obtained the valuer's report its Articles required, even though the price met the formula.
+
+Our note on the four situations that need an independent valuer: https://acuereconsultancy.com/blog/listed-company-registered-valuer-sebi-icdr.html
+
+#SEBI #PreferentialIssue #ListedCompanies #Valuation #CorporateGovernance
+
+
+------------------------------------------------------------
+
 WEEK OF 22 DEC 2026 (for review Tue 22 Dec)
 
 POST 4 (suggested Wed 23 Dec) - SAST open offer price, infrequently traded shares
